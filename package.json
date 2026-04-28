@@ -1,0 +1,19 @@
+{
+  "name": "amazon-cart-automation",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript test automation suite for Amazon shopping cart workflows",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:lt": "npx playwright test --config=config/lambdatest.config.ts",
+    "test:headed": "npx playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "fast-check": "^3.19.0"
+  }
+}
